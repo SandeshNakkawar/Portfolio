@@ -57,7 +57,7 @@ const About = () => {
         <div className="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-lg">
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-lg mb-4">
             I'm a BE Computer Engineering student at <strong>Pune Institute of Computer Technology (2022–2026)</strong> with 
-            a CGPA of 8.42. As a former Backend Developer Intern at PICT, I built secure REST APIs for 
+            a CGPA of 8.46. As a former Backend Developer Intern at PICT, I built secure REST APIs for 
             lab management with role-based access and scalable architectures.
           </p>
           <p className="text-gray-700 dark:text-gray-300 leading-relaxed text-lg mb-4">
